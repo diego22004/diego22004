@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Diego Segura
 
-<!--
-**diego22004/diego22004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I build backend systems and predictive models.**
 
-Here are some ideas to get you started:
+Software Engineering student focused on Python, event-driven architectures, distributed systems, and robust API development. I'm passionate about turning complex data into high-impact solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+* **Backend & APIs:** Python, FastAPI, Node.js, Express
+* **Data & Machine Learning:** scikit-learn, Pandas, NumPy, PostgreSQL
+* **Infrastructure & Messaging:** Redis, Linux (Ubuntu), Git / GitHub
+
+## Featured Projects
+* **[Distributed Fraud Detection Engine](https://github.com/diego22004/distributed-fraud-detection):** Producer-Consumer architecture using FastAPI, Redis as a message broker (Ubuntu), and an inference worker powered by Isolation Forest.
+* **[K-Means Segmentation Platform](https://github.com/diego22004/api-machine-learning-kmeans):** End-to-end unsupervised learning system featuring a FastAPI REST API and real-time visualization with Chart.js.
+
+## Contact
+I am currently open to **Junior** or **Trainee** opportunities. If you have an opening or simply want to connect, feel free to reach out:
+
+* **Portfolio:** [diego22004.github.io/portafolio-web](https://diego22004.github.io/portafolio-web/)
+* **LinkedIn:** [Diego Eduardo Segura Garcia](https://linkedin.com/in/diego-eduardo-segura-garcia-833a53421)
+* **Email:** [dsegura515@gmail.com](mailto:dsegura515@gmail.com)
