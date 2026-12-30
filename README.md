@@ -1,3 +1,5 @@
+[Español](README.es.md) | **English**
+
 # Hi, I'm Diego Segura
 
 **I build backend systems and predictive models.**
