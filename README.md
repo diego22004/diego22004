@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png.jpeg" alt="Diego Segura - DS.dev cover banner" width="100%" />
+</p>
+
 [Español](README.es.md) | **English**
 
 # Hi, I'm Diego Segura
